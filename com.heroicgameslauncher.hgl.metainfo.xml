@@ -100,25 +100,26 @@
     </screenshot>
   </screenshots>
   <releases>
-    <release version="v3.0.0-beta.2" date="2026-12-05">
+    <release version="v3.0.0-beta.3" date="2026-12-11">
       <description>
-        <p>Second Beta for Heroic 3.0, with a lot of fixes for the issues found on the first one, improvements on the Steam and itch.io integrations and the new Game Page. This is also the first beta with Flatpak builds for both x86_64 and aarch64.</p>
+        <p>Third and last Beta for Heroic 3.0 before the stable release, with a new Humble Bundle integration, playtime sync with Epic and a lot of fixes for the Steam integration and the download manager.</p>
         <p>Highlights</p>
         <ul>
-          <li>New game page with screenshots carousel, reorganized information and scores.</li>
-          <li>Screenshots and scores for GOG, Amazon, itch.io, Zoom and sideloaded games.</li>
-          <li>New Heroic Hexa theme with dark and light variants.</li>
-          <li>Install dialog reorganized into tabs for Installation, Components, DLCs and Wine.</li>
-          <li>Zoom store leaves experimental, and Zoom games are launching again.</li>
-          <li>New error screen with copy log buttons.</li>
+          <li>New Humble Bundle integration with library sync and installs, including native Linux and macOS builds.</li>
+          <li>itch.io games with a Linux build now install natively on Linux.</li>
+          <li>Playtime sync with Epic in both directions, and itch.io playtime is read and shown together with your local time.</li>
+          <li>Native Steam games now launch, including Half-Life 2 and Left 4 Dead.</li>
+          <li>Steam games get a DLCs tab in the install dialog, with sizes updating as DLCs are toggled.</li>
+          <li>Reorder queued downloads with drag and drop, and a fullscreen viewer for game screenshots.</li>
         </ul>
         <p>Fixes</p>
         <ul>
-          <li>Large Steam libraries no longer crash while loading, and the Steam artwork fallback is fixed.</li>
-          <li>Fixed Amazon login with a stale Nile session.</li>
-          <li>Fixed the Wine Manager crash on locales like pt_BR.</li>
-          <li>Moving a game no longer deletes it when the move fails.</li>
-          <li>Updated gogdl to 1.4.1 to fix game installs on Linux and The Witcher 3 update.</li>
+          <li>Steam on macOS and Flatpak is now experimental and disabled by default, with fixes to the Windows Steam install flow.</li>
+          <li>Fixed Steam login with a QR code, and the Steam background service now only starts when needed and stops after 15 idle minutes.</li>
+          <li>Uninstalling a Steam game now closes Steam while the files are removed.</li>
+          <li>Fixed GOG installs for games with no language list, and wrong install sizes in the install dialog.</li>
+          <li>Fixed the download progress bar jumping backwards or carrying over to a new install.</li>
+          <li>Fixed game cards turning blank after going back from the game page, and issues with sideloaded games and shortcuts.</li>
         </ul>
       </description>
     </release>

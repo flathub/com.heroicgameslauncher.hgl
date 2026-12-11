@@ -130,8 +130,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/KhronosGroup/Vulkan-Tools.git
-        tag: v1.4.362
-        commit: 532e2c0e1bce627c5188ed2c90819af2f52a12e1
+        tag: v1.4.370
+        commit: 3013c784b9227d953e405510c176fe6145c01da4
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -141,8 +141,8 @@ modules:
         sources:
           - type: git
             url: https://github.com/KhronosGroup/Vulkan-Headers.git
-            tag: v1.4.362
-            commit: ee2ec5fd83dafce291024683b50dc89219333076
+            tag: v1.4.370
+            commit: ca4ece43971296ea761ab4d80425b2bdc142db71
             x-checker-data:
               type: git
               tag-pattern: ^v([\d.]+)$
@@ -158,8 +158,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/RsyncProject/rsync.git
-        tag: v3.5.0
-        commit: 471e17dc0d68233db84db11be82c9f62f4661214
+        tag: v3.5.2
+        commit: 41bbd895668767e155b2eb6da64f37afa9cb8724
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -185,13 +185,13 @@ modules:
 
       - type: file
         only-arches: [x86_64]
-        url: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v3.0.0-beta.2/Heroic-3.0.0-beta.2-linux-x86_64.AppImage
-        sha512: 3627a040264f99547d25ceef7b4a16f821ec8910f604e8fe812d028262eb5c9585bfe11881127a7b827d17b7311ca163d15175831ba1990cec457fdf0b8bf81c
+        url: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v3.0.0-beta.3/Heroic-3.0.0-beta.3-linux-x86_64.AppImage
+        sha512: bd7cc2f09043d2eaf4862cc892d505fe3e4956384150bdc995bd93196e81ec31a943bef868c17a0a3d2fb05807455216692fb339f002cbb5ef6f0079562b49aa
 
       - type: file
         only-arches: [aarch64]
-        url: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v3.0.0-beta.2/Heroic-3.0.0-beta.2-linux-arm64.AppImage
-        sha512: 67c194eb4997a65bdb36b0809766d8484ebf7af0ad3ec02a0347d75c8d786747e2b5567bce18b8d5ee06f7084844f77ff7346b8524a3eeb6f6b9483eae5a49ba
+        url: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v3.0.0-beta.3/Heroic-3.0.0-beta.3-linux-arm64.AppImage
+        sha512: bebaa7ea44d111740b93cf0dbf94651f301d16d1ffd0d9f5bd95e07b767e12fe0064fad73931b8874af6a7d7a2f08cec32dda10e3119d878c41602adbfa5ea3a
 
   - name: platform-bootstrap
     buildsystem: simple
@@ -232,8 +232,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ip7z/7zip.git
-        tag: '26.03'
-        commit: 0766b733fe3e06dd2a7f9a3cfbf2108ac73abd17
+        tag: '26.06'
+        commit: d3296e39e1f1f92c7b41c0c3848e65640428d42d
         x-checker-data:
           type: git
 
@@ -253,8 +253,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/kyz/libmspack.git
-        tag: v1.11
-        commit: 305907723a4e7ab2018e58040059ffb5e77db837
+        tag: v1.12
+        commit: 3434c093c6d5b4ab0c95ad1247e7449271bd03d3
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -267,8 +267,8 @@ modules:
       - DESTDIR=$(FLATPAK_DEST)
     sources:
       - type: archive
-        url: https://www.rarlab.com/rar/unrarsrc-7.3.1.tar.gz
-        sha256: 634900842a3737d9cc15bbcc71d4c74cc713437e0bca296a573424fe5f2660ab
+        url: https://www.rarlab.com/rar/unrarsrc-7.3.2.tar.gz
+        sha256: f61a1160d6e2ebbda2ad353c8e82f62ab4312f97fde23c6c2c982d25e0014f99
         x-checker-data:
           type: anitya
           project-id: 13306
