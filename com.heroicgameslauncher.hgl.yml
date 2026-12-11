@@ -130,8 +130,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/KhronosGroup/Vulkan-Tools.git
-        tag: v1.4.370
-        commit: 3013c784b9227d953e405510c176fe6145c01da4
+        tag: v1.4.371
+        commit: 47610480b82aa3f15ad42029dbc6571bcfaa653d
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -141,8 +141,8 @@ modules:
         sources:
           - type: git
             url: https://github.com/KhronosGroup/Vulkan-Headers.git
-            tag: v1.4.370
-            commit: ca4ece43971296ea761ab4d80425b2bdc142db71
+            tag: v1.4.371
+            commit: 27673755cc88467e5d201001df7152475275a97f
             x-checker-data:
               type: git
               tag-pattern: ^v([\d.]+)$
