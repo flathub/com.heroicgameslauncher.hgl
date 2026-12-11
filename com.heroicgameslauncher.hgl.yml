@@ -190,8 +190,8 @@ modules:
 
       - type: file
         only-arches: [aarch64]
-        url: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v2.22.4/Heroic-2.22.4-linux-arm64.AppImage
-        sha512: 78555ee005d70838cbd0c0d8d72ff89384afbab7fc0be49e48028131324d6de9836c7df440b9b0c8c29da7ff87f911ba926a44a20319ca483461c41c3a2d7fdc
+        url: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v3.0.0-beta.3/Heroic-3.0.0-beta.3-linux-arm64.AppImage
+        sha512: bebaa7ea44d111740b93cf0dbf94651f301d16d1ffd0d9f5bd95e07b767e12fe0064fad73931b8874af6a7d7a2f08cec32dda10e3119d878c41602adbfa5ea3a
 
   - name: platform-bootstrap
     buildsystem: simple
