@@ -130,8 +130,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/KhronosGroup/Vulkan-Tools.git
-        tag: v1.4.370
-        commit: 3013c784b9227d953e405510c176fe6145c01da4
+        tag: v1.4.372
+        commit: 547852be87d09cc2d1ce6828e557f066a96f1c3d
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -141,8 +141,8 @@ modules:
         sources:
           - type: git
             url: https://github.com/KhronosGroup/Vulkan-Headers.git
-            tag: v1.4.370
-            commit: ca4ece43971296ea761ab4d80425b2bdc142db71
+            tag: v1.4.372
+            commit: b32b336a4e540ca06c830c48deee337b6f5bca20
             x-checker-data:
               type: git
               tag-pattern: ^v([\d.]+)$
@@ -267,8 +267,8 @@ modules:
       - DESTDIR=$(FLATPAK_DEST)
     sources:
       - type: archive
-        url: https://www.rarlab.com/rar/unrarsrc-7.3.2.tar.gz
-        sha256: f61a1160d6e2ebbda2ad353c8e82f62ab4312f97fde23c6c2c982d25e0014f99
+        url: https://www.rarlab.com/rar/unrarsrc-7.3.3.tar.gz
+        sha256: d4221a218c58be33154e0aba4249b6f5eb022e9f72fa7ba3d61906f63be8c970
         x-checker-data:
           type: anitya
           project-id: 13306
